@@ -1,0 +1,120 @@
+@model Book
+@{
+    ViewData["Title"] = Model.Title;
+    bool inCart = ViewBag.InCart == true;
+}
+
+<div class="book-details">
+    <div class="book-details-image">
+        @if (!string.IsNullOrEmpty(Model.CoverBase64))
+        {
+            <img src="@Model.CoverBase64" alt="@Model.Title" />
+        }
+        else
+        {
+            <img src="/images/@Model.ImageFile" alt="@Model.Title" onerror="this.src='/images/placeholder.png'" />
+        }
+    </div>
+
+    <div class="book-details-info">
+        <h1>@Model.Title</h1>
+        <p class="author"><strong>Автор:</strong> @Model.Author</p>
+        <p><strong>Год издания:</strong> @Model.Year</p>
+        <p><strong>Жанр:</strong> @Model.Genre</p>
+        <p><strong>Возрастная категория:</strong> @Model.AgeCategory</p>
+        <p><strong>Осталось на складе:</strong> @Model.Stock шт.</p>
+        <p class="price-big">@Model.Price ₽</p>
+        <p class="description">@Model.Description</p>
+
+        @if (inCart)
+        {
+            <button class="btn btn-in-cart" id="cartBtn" data-id="@Model.Id" disabled>✅ В корзине</button>
+        }
+        else
+        {
+            <button class="btn btn-primary" id="cartBtn" data-id="@Model.Id">🛒 Добавить в корзину</button>
+        }
+
+        <div class="rating-block">
+            <p>Оцените книгу:</p>
+            <button class="btn btn-like" id="likeBtn" data-id="@Model.Id">
+                👍 <span id="likesCount">@Model.Likes</span>
+            </button>
+            <button class="btn btn-dislike" id="dislikeBtn" data-id="@Model.Id">
+                👎 <span id="dislikesCount">@Model.Dislikes</span>
+            </button>
+        </div>
+
+        <a href="/Catalog" class="btn btn-secondary" style="margin-top:15px;">← Назад в каталог</a>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+const cartBtn = document.getElementById('cartBtn');
+if (cartBtn && !cartBtn.disabled) {
+    cartBtn.addEventListener('click', function () {
+        fetch('/Cart/Add', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ bookId: parseInt(this.dataset.id) })
+        })
+        .then(r => r.json())
+        .then(data => {
+            showToast(data.message);
+            document.getElementById('cartBadge').textContent = data.cartCount;
+            // Сменить кнопку
+            cartBtn.textContent = '✅ В корзине';
+            cartBtn.classList.remove('btn-primary');
+            cartBtn.classList.add('btn-in-cart');
+            cartBtn.disabled = true;
+        });
+    });
+}
+
+// null = не голосовал, true = лайк, false = дизлайк
+let currentVote = null;
+
+function rate(isLike) {
+    const bookId = parseInt(document.getElementById('likeBtn').dataset.id);
+    const likeBtn    = document.getElementById('likeBtn');
+    const dislikeBtn = document.getElementById('dislikeBtn');
+
+    
+    if (currentVote === isLike) return;
+
+   
+    const undoPrev = currentVote !== null
+        ? fetch('/Catalog/Rate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ bookId, isLike: !isLike, undo: true })
+          }).then(r => r.json())
+        : Promise.resolve(null);
+
+    undoPrev.then(() => {
+        
+        fetch('/Catalog/Rate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ bookId, isLike, undo: false })
+        })
+        .then(r => r.json())
+        .then(data => {
+            document.getElementById('likesCount').textContent    = data.likes;
+            document.getElementById('dislikesCount').textContent = data.dislikes;
+
+            
+            likeBtn.classList.toggle('btn-active', isLike === true);
+            dislikeBtn.classList.toggle('btn-active', isLike === false);
+
+            currentVote = isLike;
+            showToast(isLike ? '👍 Лайк засчитан!' : '👎 Дизлайк засчитан!');
+        });
+    });
+}
+
+document.getElementById('likeBtn').addEventListener('click', () => rate(true));
+document.getElementById('dislikeBtn').addEventListener('click', () => rate(false));
+</script>
+}

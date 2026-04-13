@@ -1,0 +1,94 @@
+@model List<CartItem>
+@{
+    ViewData["Title"] = "Корзина";
+    decimal total = ViewBag.Total;
+}
+
+<div class="cart-header">
+    <h2>Ваша корзина</h2>
+    <div class="cart-info">
+        <p class="items-count"><span id="cartItemsCount">@Model.Count</span> книг</p>
+        <p class="total-price"><span id="cartTotal">@total</span> ₽</p>
+    </div>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="empty-cart">
+        <p>🛒 Ваша корзина пуста</p>
+        <a href="/Catalog" class="btn btn-primary">Перейти в каталог</a>
+    </div>
+}
+else
+{
+    <div class="cart-container">
+        <div class="cart-list" id="cartList">
+            @foreach (var item in Model)
+            {
+                <div class="cart-item" id="cart-item-@item.BookId">
+                    <div class="item-image">
+                        @if (!string.IsNullOrEmpty(item.CoverBase64))
+                        {
+                            <img src="@item.CoverBase64" alt="@item.Title" />
+                        }
+                        else
+                        {
+                            <img src="/images/@item.ImageFile" alt="@item.Title" onerror="this.src='/images/placeholder.png'" />
+                        }
+                    </div>
+                    <div class="item-details">
+                        <p><strong>@item.Title</strong></p>
+                        <p class="item-author">@item.Author</p>
+                    </div>
+                    <div class="item-price">
+                        <p class="price">@item.Price ₽</p>
+                    </div>
+                    <button class="remove-btn" onclick="removeItem(@item.BookId)">✕ Удалить</button>
+                </div>
+            }
+        </div>
+
+        <div class="cart-summary">
+            <p>Итого: <strong><span id="summaryTotal">@total</span> ₽</strong></p>
+            <button class="btn btn-primary" style="width:100%">Оформить заказ</button>
+            <button class="btn btn-danger" id="clearCartBtn" style="width:100%; margin-top:10px;">
+                🗑 Очистить корзину
+            </button>
+        </div>
+    </div>
+}
+
+@section Scripts {
+<script>
+function removeItem(bookId) {
+    fetch('/Cart/Remove', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ bookId })
+    })
+    .then(r => r.json())
+    .then(data => {
+        document.getElementById('cart-item-' + bookId)?.remove();
+        updateSummary(data.cartCount, data.cartTotal);
+        showToast('Книга удалена из корзины');
+        if (data.cartCount === 0) location.reload();
+    });
+}
+
+document.getElementById('clearCartBtn')?.addEventListener('click', function () {
+    if (!confirm('Очистить всю корзину?')) return;
+    fetch('/Cart/Clear', { method: 'POST' })
+        .then(r => r.json())
+        .then(data => {
+            location.reload();
+        });
+});
+
+function updateSummary(count, total) {
+    document.getElementById('cartItemsCount').textContent = count;
+    document.getElementById('cartTotal').textContent      = total;
+    document.getElementById('summaryTotal').textContent   = total;
+    document.getElementById('cartBadge').textContent      = count;
+}
+</script>
+}

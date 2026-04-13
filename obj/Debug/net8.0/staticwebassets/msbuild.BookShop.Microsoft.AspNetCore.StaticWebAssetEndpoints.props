@@ -1,0 +1,172 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/BookShop/css/site.7k6xhdmlj6.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7k6xhdmlj6"},{"Name":"integrity","Value":"sha256-d0Rn7N1yCL8nVWiFwyxG1oY0HQT/PP1zWo121h/GVgs="},{"Name":"label","Value":"_content/BookShop/css/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"13424"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022d0Rn7N1yCL8nVWiFwyxG1oY0HQT/PP1zWo121h/GVgs=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/css/site.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-d0Rn7N1yCL8nVWiFwyxG1oY0HQT/PP1zWo121h/GVgs="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"13424"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022d0Rn7N1yCL8nVWiFwyxG1oY0HQT/PP1zWo121h/GVgs=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/1.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\1.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-O7dJ6J9U535L0Zf4JIhQsrIz1cqeTZSIEsIaTIfVJGg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"15100"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022O7dJ6J9U535L0Zf4JIhQsrIz1cqeTZSIEsIaTIfVJGg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/1.vr545b12ab.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\1.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"vr545b12ab"},{"Name":"integrity","Value":"sha256-O7dJ6J9U535L0Zf4JIhQsrIz1cqeTZSIEsIaTIfVJGg="},{"Name":"label","Value":"_content/BookShop/images/1.jpeg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"15100"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022O7dJ6J9U535L0Zf4JIhQsrIz1cqeTZSIEsIaTIfVJGg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/2.1uwwukih7j.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\2.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1uwwukih7j"},{"Name":"integrity","Value":"sha256-OXzx7PQDeKAupWo0RAvsElG0yHFuY3ldF6qSoFpXxmc="},{"Name":"label","Value":"_content/BookShop/images/2.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"51870"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022OXzx7PQDeKAupWo0RAvsElG0yHFuY3ldF6qSoFpXxmc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/2.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\2.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-OXzx7PQDeKAupWo0RAvsElG0yHFuY3ldF6qSoFpXxmc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"51870"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022OXzx7PQDeKAupWo0RAvsElG0yHFuY3ldF6qSoFpXxmc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/3.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\3.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-LxGhjWB/GkSNtP42tyu/E37LtCJnKMjYl/O50gsDjLo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"83929"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022LxGhjWB/GkSNtP42tyu/E37LtCJnKMjYl/O50gsDjLo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/3.thpzfle7bl.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\3.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"thpzfle7bl"},{"Name":"integrity","Value":"sha256-LxGhjWB/GkSNtP42tyu/E37LtCJnKMjYl/O50gsDjLo="},{"Name":"label","Value":"_content/BookShop/images/3.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"83929"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022LxGhjWB/GkSNtP42tyu/E37LtCJnKMjYl/O50gsDjLo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/4.7kgju89f9o.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\4.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7kgju89f9o"},{"Name":"integrity","Value":"sha256-addVXVvMITD1xF0WAzn2xTvfFqn6OUbZO\u002BozVwBo0ds="},{"Name":"label","Value":"_content/BookShop/images/4.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"71080"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022addVXVvMITD1xF0WAzn2xTvfFqn6OUbZO\u002BozVwBo0ds=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/4.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\4.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-addVXVvMITD1xF0WAzn2xTvfFqn6OUbZO\u002BozVwBo0ds="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"71080"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022addVXVvMITD1xF0WAzn2xTvfFqn6OUbZO\u002BozVwBo0ds=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/5.6dhk0px0wa.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\5.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6dhk0px0wa"},{"Name":"integrity","Value":"sha256-Flc\u002BWCPgjN63AiWv63TzSSHJc\u002BoYk5/FTTTXOMX3IN0="},{"Name":"label","Value":"_content/BookShop/images/5.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"16244"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022Flc\u002BWCPgjN63AiWv63TzSSHJc\u002BoYk5/FTTTXOMX3IN0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/5.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\5.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Flc\u002BWCPgjN63AiWv63TzSSHJc\u002BoYk5/FTTTXOMX3IN0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"16244"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022Flc\u002BWCPgjN63AiWv63TzSSHJc\u002BoYk5/FTTTXOMX3IN0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/6.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\6.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-/uPTfCVMqsPBG2VSSsEGD9CXcmqkUuWUA5a011Vhlxk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"115242"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022/uPTfCVMqsPBG2VSSsEGD9CXcmqkUuWUA5a011Vhlxk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/6.qaszehjvr9.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\6.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qaszehjvr9"},{"Name":"integrity","Value":"sha256-/uPTfCVMqsPBG2VSSsEGD9CXcmqkUuWUA5a011Vhlxk="},{"Name":"label","Value":"_content/BookShop/images/6.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"115242"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022/uPTfCVMqsPBG2VSSsEGD9CXcmqkUuWUA5a011Vhlxk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/7.3xutmf6mwo.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\7.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3xutmf6mwo"},{"Name":"integrity","Value":"sha256-x5N8jvP7ayAw9Kn0\u002BUKrXngWq/zORXEx1wNMAIs5N0I="},{"Name":"label","Value":"_content/BookShop/images/7.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"256716"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022x5N8jvP7ayAw9Kn0\u002BUKrXngWq/zORXEx1wNMAIs5N0I=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/7.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\7.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-x5N8jvP7ayAw9Kn0\u002BUKrXngWq/zORXEx1wNMAIs5N0I="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"256716"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022x5N8jvP7ayAw9Kn0\u002BUKrXngWq/zORXEx1wNMAIs5N0I=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/8.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\8.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-t/rHT9vq\u002Bd1JGhub\u002BQ/iqtGny\u002BVe6LE5NBOMmrf70oI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"995680"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022t/rHT9vq\u002Bd1JGhub\u002BQ/iqtGny\u002BVe6LE5NBOMmrf70oI=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/8.rb1oqtblz9.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\8.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rb1oqtblz9"},{"Name":"integrity","Value":"sha256-t/rHT9vq\u002Bd1JGhub\u002BQ/iqtGny\u002BVe6LE5NBOMmrf70oI="},{"Name":"label","Value":"_content/BookShop/images/8.jpeg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"995680"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022t/rHT9vq\u002Bd1JGhub\u002BQ/iqtGny\u002BVe6LE5NBOMmrf70oI=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/logo.khhmgxau5l.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"khhmgxau5l"},{"Name":"integrity","Value":"sha256-CFaUnMec17onqLJue0JCT20aSVJVX0VgXSIkuy0X92k="},{"Name":"label","Value":"_content/BookShop/images/logo.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"28078"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022CFaUnMec17onqLJue0JCT20aSVJVX0VgXSIkuy0X92k=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/logo.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-CFaUnMec17onqLJue0JCT20aSVJVX0VgXSIkuy0X92k="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"28078"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022CFaUnMec17onqLJue0JCT20aSVJVX0VgXSIkuy0X92k=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/placeholder.k1rsbw3kb9.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\placeholder.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"k1rsbw3kb9"},{"Name":"integrity","Value":"sha256-GO0zCARD8uLKee7NYp4S1GNsm8g1Q6TkXLjb5T4LS\u002Bc="},{"Name":"label","Value":"_content/BookShop/images/placeholder.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"69"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022GO0zCARD8uLKee7NYp4S1GNsm8g1Q6TkXLjb5T4LS\u002Bc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/images/placeholder.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\placeholder.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-GO0zCARD8uLKee7NYp4S1GNsm8g1Q6TkXLjb5T4LS\u002Bc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"69"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022GO0zCARD8uLKee7NYp4S1GNsm8g1Q6TkXLjb5T4LS\u002Bc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/js/addBook.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\addBook.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Kq3KYm57beE4NujO6A8ZDkDw5/cgJIWxD6eDFFjY14Y="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5824"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022Kq3KYm57beE4NujO6A8ZDkDw5/cgJIWxD6eDFFjY14Y=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/js/addBook.y2o1x39dbo.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\addBook.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"y2o1x39dbo"},{"Name":"integrity","Value":"sha256-Kq3KYm57beE4NujO6A8ZDkDw5/cgJIWxD6eDFFjY14Y="},{"Name":"label","Value":"_content/BookShop/js/addBook.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5824"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022Kq3KYm57beE4NujO6A8ZDkDw5/cgJIWxD6eDFFjY14Y=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/js/catalog.jn3ndkcytq.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\catalog.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"jn3ndkcytq"},{"Name":"integrity","Value":"sha256-wVCvFc13Wwjyd3x/Nnb4aSSeD9qgrrV/eJj3N/8QDLc="},{"Name":"label","Value":"_content/BookShop/js/catalog.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5467"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022wVCvFc13Wwjyd3x/Nnb4aSSeD9qgrrV/eJj3N/8QDLc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:54:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/js/catalog.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\catalog.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-wVCvFc13Wwjyd3x/Nnb4aSSeD9qgrrV/eJj3N/8QDLc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5467"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022wVCvFc13Wwjyd3x/Nnb4aSSeD9qgrrV/eJj3N/8QDLc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:54:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/js/site.9ayq6f7hww.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9ayq6f7hww"},{"Name":"integrity","Value":"sha256-EUJIN6gSwINqpzkUlUKbI\u002BLjmqMEMpAt3JbozH6S8xA="},{"Name":"label","Value":"_content/BookShop/js/site.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"590"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022EUJIN6gSwINqpzkUlUKbI\u002BLjmqMEMpAt3JbozH6S8xA=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BookShop/js/site.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EUJIN6gSwINqpzkUlUKbI\u002BLjmqMEMpAt3JbozH6S8xA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"590"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022EUJIN6gSwINqpzkUlUKbI\u002BLjmqMEMpAt3JbozH6S8xA=\u0022"},{"Name":"Last-Modified","Value":"Mon, 02 Mar 2026 10:33:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

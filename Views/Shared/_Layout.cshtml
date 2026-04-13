@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"] – Книжный магазин «Почитай»</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">
+        <a href="/">📚 Почитай</a>
+    </div>
+    <nav>
+        <a href="/">Главная</a>
+        <a href="/Catalog">Каталог</a>
+        <a href="/Home/Contacts">Контакты</a>
+        <a href="/Catalog/AddBook">Добавить книгу</a>
+        <a href="/Cart" class="cart-link">
+            Корзина
+            <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+    </nav>
+</header>
+
+<main>
+    @RenderBody()
+</main>
+
+<footer class="site-footer">
+    <div class="footer-top">
+        <div class="footer-logo">
+            <span>📚</span>
+            <p>Книжный магазин «Почитай»</p>
+        </div>
+        <div class="footer-nav">
+            <p><strong>Навигация</strong></p>
+            <ul>
+                <li><a href="/">Главная</a></li>
+                <li><a href="/Catalog">Каталог</a></li>
+                <li><a href="/Catalog/AddBook">Добавить книгу</a></li>
+                <li><a href="/Home/Contacts">Контакты</a></li>
+            </ul>
+        </div>
+        <div class="footer-contacts">
+            <p><strong>Контакты</strong></p>
+            <p>Email: info@bookshop.ru</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+            <p>Адрес: г. Самара, ул. Литературная, 12</p>
+        </div>
+        <div class="footer-social">
+            <p><strong>Мы в соцсетях</strong></p>
+            <p><a href="#">VK</a> | <a href="#">Telegram</a></p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Книжный магазин «Почитай». Все права защищены.</p>
+    </div>
+</footer>
+
+<div id="toast" class="toast"></div>
+
+<script src="~/js/site.js"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

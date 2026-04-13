@@ -1,0 +1,96 @@
+@model List<Book>
+@{
+    ViewData["Title"] = "Каталог книг";
+    int total    = ViewBag.TotalCount;
+    int page     = ViewBag.Page;
+    int pageSize = ViewBag.PageSize;
+    var cartIds  = (HashSet<int>)(ViewBag.CartIds ?? new HashSet<int>());
+}
+
+<h1>Каталог книг «Почитай»</h1>
+
+<div class="catalog-header">
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="🔍 Поиск по названию или автору..." />
+
+        <select id="sortSelect">
+            <option value="stock">По остатку (по умолч.)</option>
+            <option value="price_asc">Цена ↑</option>
+            <option value="price_desc">Цена ↓</option>
+            <option value="year">По году</option>
+        </select>
+
+        <select id="genreSelect">
+            <option value="all">Все жанры</option>
+            <option value="Классика">Классика</option>
+            <option value="Роман">Роман</option>
+            <option value="Фантастика">Фантастика</option>
+            <option value="Детектив">Детектив</option>
+        </select>
+
+        <select id="ageSelect">
+            <option value="all">Все возрасты</option>
+            <option value="0+">0+</option>
+            <option value="6+">6+</option>
+            <option value="12+">12+</option>
+            <option value="16+">16+</option>
+            <option value="18+">18+</option>
+        </select>
+
+        <div class="price-range">
+            <label>Цена:</label>
+            <input type="number" id="priceFrom" placeholder="от" min="0" />
+            <span>—</span>
+            <input type="number" id="priceTo" placeholder="до" min="0" />
+        </div>
+    </div>
+</div>
+
+<p class="results-info">
+    Найдено: <span id="totalCount">@total</span> книг
+    <span id="loadingSpinner" class="spinner" style="display:none">⏳</span>
+</p>
+
+<div class="grid" id="booksGrid">
+    @foreach (var book in Model)
+    {
+        bool inCart = cartIds.Contains(book.Id);
+        <div class="book-card" data-id="@book.Id">
+            <a href="/Catalog/Details/@book.Id">
+                @if (!string.IsNullOrEmpty(book.CoverBase64))
+                {
+                    <img src="@book.CoverBase64" alt="@book.Title" />
+                }
+                else
+                {
+                    <img src="/images/@book.ImageFile" alt="@book.Title" onerror="this.src='/images/placeholder.png'" />
+                }
+                <h3>@book.Title</h3>
+            </a>
+            <p class="author">@book.Author</p>
+            <p>Осталось: <strong>@book.Stock</strong></p>
+            <p class="price">@book.Price ₽</p>
+            <p class="meta">@book.Genre · @book.AgeCategory</p>
+            @if (inCart)
+            {
+                <button class="btn btn-in-cart in-cart-label" data-id="@book.Id" disabled>✅ В корзине</button>
+            }
+            else
+            {
+                <button class="btn btn-primary add-to-cart-btn" data-id="@book.Id">🛒 В корзину</button>
+            }
+        </div>
+    }
+</div>
+
+<div class="load-more-wrapper">
+    <button id="loadMoreBtn" class="btn btn-secondary"
+            data-page="2"
+            @(total <= pageSize ? "style=display:none" : "")>
+        Загрузить ещё
+    </button>
+</div>
+
+@section Scripts {
+<script src="~/js/catalog.js"></script>
+}

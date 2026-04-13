@@ -1,0 +1,28 @@
+@model List<Book>
+@{
+    ViewData["Title"] = "Главная";
+}
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Добро пожаловать в «Почитай»</h1>
+        <p>Огромный выбор книг на любой вкус. Быстрая доставка. Лучшие цены.</p>
+        <a href="/Catalog" class="btn btn-primary">Перейти в каталог</a>
+    </div>
+</section>
+
+<section class="featured">
+    <h2>Популярные книги</h2>
+    <div class="grid">
+        @foreach (var book in Model)
+        {
+            <a href="/Catalog/Details/@book.Id" class="book-card">
+                <img src="/images/@book.ImageFile" alt="@book.Title" onerror="this.src='/images/placeholder.png'"/>
+                <h3>@book.Title</h3>
+                <p class="author">@book.Author</p>
+                <p class="price">@book.Price ₽</p>
+                <span class="badge">❤️ @book.Likes</span>
+            </a>
+        }
+    </div>
+</section>

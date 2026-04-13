@@ -1,0 +1,98 @@
+@{
+    ViewData["Title"] = "Добавить книгу";
+}
+
+<h1 class="title">Добавить новую книгу</h1>
+
+
+<form id="addBookForm" class="form" novalidate>
+
+    <label>
+        Название книги
+        <input type="text" id="title" placeholder="Введите название" />
+        <div class="hint">Минимум 3 символа, только буквы, цифры и пробелы.</div>
+        <div class="error" id="error-title"></div>
+    </label>
+
+    <label>
+        Автор
+        <input type="text" id="author" placeholder="Введите автора" />
+        <div class="hint">Формат: Имя Фамилия. Только буквы.</div>
+        <div class="error" id="error-author"></div>
+    </label>
+
+    <label>
+        Год издания
+        <input type="number" id="year" placeholder="Например: 1984" />
+        <div class="hint">Год в диапазоне 1500–2026.</div>
+        <div class="error" id="error-year"></div>
+    </label>
+
+    <label>
+        Цена (₽)
+        <input type="number" id="price" placeholder="Например: 500" />
+        <div class="hint">Цена должна быть от 1 до 50000 ₽.</div>
+        <div class="error" id="error-price"></div>
+    </label>
+
+    <label>
+        Количество на складе
+        <input type="number" id="stock" placeholder="Например: 10" />
+        <div class="hint">Только целое число от 0 до 999.</div>
+        <div class="error" id="error-stock"></div>
+    </label>
+
+    <label>
+        Жанр
+        <select id="genre">
+            <option value="">-- выберите жанр --</option>
+            <option value="Классика">Классика</option>
+            <option value="Роман">Роман</option>
+            <option value="Фантастика">Фантастика</option>
+            <option value="Детектив">Детектив</option>
+        </select>
+        <div class="error" id="error-genre"></div>
+    </label>
+
+    <label>
+        Возрастная категория
+        <select id="ageCategory">
+            <option value="">-- выберите категорию --</option>
+            <option value="0+">0+</option>
+            <option value="6+">6+</option>
+            <option value="12+">12+</option>
+            <option value="16+">16+</option>
+            <option value="18+">18+</option>
+        </select>
+        <div class="error" id="error-age"></div>
+    </label>
+
+    <label>
+        Описание
+        <textarea id="description" placeholder="Краткое описание книги..." rows="4"></textarea>
+    </label>
+
+    <!-- Загрузка обложки -->
+    <label>
+        Обложка книги
+        <div class="cover-upload-area" id="coverUploadArea">
+            <input type="file" id="cover" accept="image/*" class="cover-input">
+            <div class="cover-placeholder" id="coverPlaceholder">
+                <span style="font-size:48px">🖼️</span>
+                <span>Нажмите или перетащите изображение</span>
+                <span class="cover-hint">JPG, PNG, WEBP — до 5 МБ</span>
+            </div>
+            <img id="coverPreview" class="cover-preview" src="" alt="Превью обложки">
+            <button type="button" class="cover-remove" id="coverRemove" title="Удалить">✕</button>
+        </div>
+        <div class="error" id="error-cover"></div>
+    </label>
+
+    <div id="formSuccess" class="success-msg" style="display:none"></div>
+
+    <button type="submit" class="submit-btn">Добавить книгу</button>
+</form>
+
+@section Scripts {
+<script src="~/js/addBook.js"></script>
+}
